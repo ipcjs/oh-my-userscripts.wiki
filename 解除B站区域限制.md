@@ -2,14 +2,15 @@
 
 ### 如何安装脚本？
 
-使用脚本前必须安装扩展，各浏览器对应的扩展见这个页面：[如何安装用户脚本](https://greasyfork.org/zh-CN/help/installing-user-scripts)。  
-对于国内的360极速浏览器、猎豹浏览器等其实上就是Chrome加个壳，安装[Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)就行了。打不开那个链接的同学在去这个页面下载：[常用Crx离线安装包下载](https://yurl.sinaapp.com/crx2.php)
+1. 使用脚本前必须安装扩展，各浏览器对应的扩展见这个页面：[如何安装用户脚本](https://greasyfork.org/zh-CN/help/installing-user-scripts)。  
+2. 对于国内的360极速浏览器、猎豹浏览器等其实上就是Chrome加个壳，安装[Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)就行了。  
+3. 打不开那个链接的同学可以这个页面下载：[常用Crx离线安装包下载](https://yurl.sinaapp.com/crx2.php)。下载下来的crx文件可能不能直接安装，手动需要拖到扩展管理界面（一般为`chrome://extensions/`）中，应该就能安装成功了。
 
 
 
 ### 安装脚本后打开番剧视频的播放页面变卡？
 
-因为该脚本是通过拦截获取视频地址的请求，从另一个服务器获取真实视频地址的方式实现的。获取真实视频地址的操作实在主线程中进行的，所以必然会卡一下。。。不过大家请放心，在不需要替换视频地址的页面是不会去进行这些操作的。
+1. 因为该脚本是通过拦截获取视频地址的请求，从另一个服务器获取真实视频地址的方式实现的。获取真实视频地址的操作是在主线程中进行的，所以必然会卡一下。。。不过大家请放心，在不需要替换视频地址的页面是不会去进行这些操作的。
 
 ### 安装脚本后无效？
 
