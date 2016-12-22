@@ -2,11 +2,16 @@
 
 ### 如何安装脚本？
 
-1. 使用脚本前必须安装扩展，各浏览器对应的扩展见这个页面：[如何安装用户脚本](https://greasyfork.org/zh-CN/help/installing-user-scripts)。  
-2. 对于国内的360极速浏览器、猎豹浏览器等其实上就是Chrome加个壳，安装[Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)就行了。  
-3. 打不开那个链接的同学可以这个页面下载：[常用Crx离线安装包下载](https://yurl.sinaapp.com/crx2.php)。下载下来的crx文件可能不能直接安装，手动需要拖到扩展管理界面（一般为`chrome://extensions/`）中，应该就能安装成功了。
+使用脚本前必须安装扩展，各浏览器对应的扩展如下：
 
-
+1. Firefox浏览器：[Greasemonkey](https://addons.mozilla.org/zh-CN/firefox/addon/greasemonkey/)
+2. 傲游浏览器：[Violentmonkey](http://extension.maxthon.com/detail/index.php?view_id=1680)
+3. Chrome浏览器：[Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)
+    * 访问不了[Chrome 网上应用店](https://chrome.google.com/webstore/category/extensions)的同鞋可以到下面的地址下载crx文件。下载下来的crx文件可能不能直接安装，需要手动拖到扩展管理界面（一般为`chrome://extensions/`）中，应该就能安装成功了：
+        * [Tampermonkey各版本百度网盘](http://pan.baidu.com/s/1nuCc4Al)
+        * [常用Crx离线安装包下载](https://yurl.sinaapp.com/crx2.php)
+    * 国内的360极速浏览器、猎豹浏览器等其实上就是Chrome加个壳，装Tampermonkey就行了
+    * 搜狗高速浏览器：[Tampermonkey Legacy](http://ie.sogou.com/app/app_4326.html)
 
 ### 安装脚本后打开番剧视频的播放页面变卡？
 
