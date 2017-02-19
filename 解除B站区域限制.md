@@ -30,6 +30,13 @@
 2. 确定当前视频拥有1080P画质的版本
 3. 确定你登录了[我的反向代理服务器](http://biliplus.ipcjsdev.tk/login)；注意，当前只支持“使用bilibili账号密码进行登录”
 
+### https下无效？
+B站当前是支持https的，但默认还是用http。因为我的反向代理服务器还没有支持https的原因，获取真实播放地址的网络请求默认会被Chrome、Firefox阻止。。
+
+- Chrome永久解除阻止的方法是，启动时添加参数`--allow-running-insecure-content`（**不推荐**）
+- Firefox临时解除阻止的方法是，点击地址栏左侧的锁状图标，选择`暂时解除保护`
+
+
 ### 想要帮忙维护？
 
 1. 源码仓库：[ipcjs/bilibili-helper at user.js](https://github.com/ipcjs/bilibili-helper/tree/user.js)
