@@ -36,6 +36,12 @@ B站当前是支持https的，但默认还是用http。因为我的反向代理�
 - Chrome永久解除阻止的方法是，启动时添加参数`--allow-running-insecure-content`（**不推荐**）
 - Firefox临时解除阻止的方法是，点击地址栏左侧的锁状图标，选择`暂时解除保护`
 
+### 大会员账号被B站永封了？<img src="http://bbs.saraba1st.com/2b/static/image/smiley/nq/010.gif" alt="懵逼"/>
+
+0. 注册并登录一个小号
+1. 修改脚本中的变量`i_am_a_big_member_who_is_permanently_banned`为`true`
+2. 在[我的反向代理服务器](http://biliplus.ipcjsdev.tk/login)中使用账号密码登录被永封的大会员账号
+3. 就可以用小号看1080P了<img src="http://bbs.saraba1st.com/2b/static/image/smiley/nq/001.gif" alt="扭曲"/>
 
 ### 想要帮忙维护？
 
