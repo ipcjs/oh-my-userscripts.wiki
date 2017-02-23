@@ -39,7 +39,7 @@ B站当前是支持https的，但默认还是用http。因为我的反向代理�
 ### 大会员账号被B站永封了？<img src="http://bbs.saraba1st.com/2b/static/image/smiley/nq/010.gif" alt="懵逼"/>
 
 0. 注册并登录一个小号
-1. 修改脚本中的变量`i_am_a_big_member_who_is_permanently_banned`为`true`
+1. 安装并修改[脚本](https://greasyfork.org/zh-CN/scripts/25718-%E8%A7%A3%E9%99%A4b%E7%AB%99%E5%8C%BA%E5%9F%9F%E9%99%90%E5%88%B6)中的变量`i_am_a_big_member_who_is_permanently_banned`为`true`
 2. 在[我的反向代理服务器](http://biliplus.ipcjsdev.tk/login)中使用账号密码登录被永封的大会员账号
 3. 就可以用小号看1080P了<img src="http://bbs.saraba1st.com/2b/static/image/smiley/nq/001.gif" alt="扭曲"/>
 
